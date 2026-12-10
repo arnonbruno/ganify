@@ -1,0 +1,7 @@
+# Direct dependencies for the offline release-gate tests.
+numpy==1.26.4
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.7.2
+PyYAML==6.0.3
+pytest==8.4.2

@@ -1,4 +1,4 @@
-# GANify (v. 2.0.0)
+# GANify (2.0.0 development)
 
 <p align="center">
 <img width="200" height="200" src="logo.png" alt="GANify logo">
@@ -49,17 +49,27 @@ KuaiRand worker time per fit was about 51 seconds for 1.1, 23 seconds for the re
 
 ## Installation
 
-```bash
-pip install ganify==2.0.0
-```
-
-From a checkout:
+The code documented on this branch is the **unreleased 2.0.0 development
+version**. Install it from a checkout:
 
 ```bash
-pip install .
+git clone https://github.com/arnonbruno/ganify.git
+cd ganify
+python -m pip install .
 ```
 
-GANify needs Python 3.8 or newer, TensorFlow 2.2 or newer, NumPy, pandas, scikit-learn, matplotlib, and tqdm.
+The latest version currently available on [PyPI](https://pypi.org/project/ganify/)
+is the older 1.0.10 release. Its API and capabilities may differ from the
+2.0.0 development version described below:
+
+```bash
+python -m pip install ganify==1.0.10
+```
+
+The source version declares Python 3.8 or newer, TensorFlow 2.2 or newer,
+NumPy, pandas, scikit-learn, matplotlib, and tqdm. Dependency versions are not
+yet locked, and the older PyPI release has not been tested as part of this
+documentation update.
 
 ## Quick start
 

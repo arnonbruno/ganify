@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository."
+type: software
+title: "GANify: Generative Adversarial Networks for Tabular Data"
+authors:
+  - family-names: Dos Santos
+    given-names: Arnon Bruno Ventrilho
+repository-code: "https://github.com/arnonbruno/ganify"
